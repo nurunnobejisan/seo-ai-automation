@@ -1,5 +1,7 @@
 # SEO & AI Visibility Baseline Report Automation
 
+[![ci](https://github.com/nurunnobejisan/seo-ai-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/nurunnobejisan/seo-ai-automation/actions/workflows/ci.yml)
+
 A semi-automated workflow for turning client source files (SEMrush, AI Visibility Suite, GA4, GSC, Brand Revenue) into a validated 14-tab Google Sheets dataset and a populated **copy** of a 14-slide Baseline Google Slides template + PDF export.
 
 > **Important:** Missing or uncertain values are never invented or converted to zero. This workflow separates **extraction**, **validation**, **analyst review**, and **report generation**.
